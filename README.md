@@ -1,26 +1,29 @@
-## Hola, soy Lorena Mártir
+<div align="center">
+ 
+## Hi, I'm Lorena Mártir
  
 [![GitHub](https://img.shields.io/badge/@lorenaMartir22-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/lorenaMartir22)
 [![Email](https://img.shields.io/badge/martirmorenolorena@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:martirmorenolorena@gmail.com)
-![Ubicación](https://img.shields.io/badge/Granada,%20España-555555?style=flat-square&logo=googlemaps&logoColor=white)
-<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TU-USUARIO) -->
+![Location](https://img.shields.io/badge/Granada,%20Spain-555555?style=flat-square&logo=googlemaps&logoColor=white)
+<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-USERNAME) -->
  
-💻 *Desarrolladora web **full stack** en formación.*
+💻 *Aspiring **full stack** web developer.*
  
-🤖 *Me interesan la **IA** y el **Big Data**.*
+🤖 *Interested in **AI** and **Big Data**.*
  
-🎓 *FP Superior en Desarrollo de Aplicaciones Web | 🏢 Prácticas en Tu Asistente de IA S.L. | 🇬🇧 Inglés C1*
+🎓 *Web Application Development student | 🏢 Intern at Tu Asistente de IA S.L. | 🇬🇧 English C1*
  
-🌱 *Siempre aprendiendo algo nuevo.*
+🌱 *Always learning something new.*
  
-### Proyectos
+### Projects
  
-<a href="https://github.com/lorenaMartir22/web-equipo"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lorenaMartir22&repo=web-equipo&theme=radical&hide_border=true" /></a>
-<a href="https://github.com/lorenaMartir22/DWEC-26-27Lorena"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lorenaMartir22&repo=DWEC-26-27Lorena&theme=radical&hide_border=true" /></a>
-<a href="https://github.com/lorenaMartir22/proyectoJAVA"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lorenaMartir22&repo=proyectoJAVA&theme=radical&hide_border=true" /></a>
-<a href="https://github.com/lorenaMartir22/Despliegue-DAW"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lorenaMartir22&repo=Despliegue-DAW&theme=radical&hide_border=true" /></a>
+[![web-equipo](https://img.shields.io/badge/web--equipo-Team%20website%20with%20Gitflow-ff4f8b?style=for-the-badge&logo=github&logoColor=white&labelColor=141321)](https://github.com/lorenaMartir22/web-equipo)
+[![DWEC](https://img.shields.io/badge/DWEC-JavaScript%20exercises-ff4f8b?style=for-the-badge&logo=javascript&logoColor=white&labelColor=141321)](https://github.com/lorenaMartir22/DWEC-26-27Lorena)
  
-### Tecnologías
+[![proyectoJAVA](https://img.shields.io/badge/proyectoJAVA-OOP%20in%20Java-ff4f8b?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=141321)](https://github.com/lorenaMartir22/proyectoJAVA)
+[![Despliegue-DAW](https://img.shields.io/badge/Despliegue--DAW-Web%20deployment-ff4f8b?style=for-the-badge&logo=serverfault&logoColor=white&labelColor=141321)](https://github.com/lorenaMartir22/Despliegue-DAW)
+ 
+### Tech Stack
  
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -41,7 +44,9 @@
 ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
 ![After Effects](https://img.shields.io/badge/After%20Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=white)
  
-### Estadísticas
+### Stats
  
-<img src="https://github-readme-stats.vercel.app/api?username=lorenaMartir22&show_icons=true&theme=radical&hide_border=true&locale=es" />
+<img src="https://streak-stats.demolab.com?user=lorenaMartir22&theme=radical&hide_border=true" />
+ 
+</div>
  
