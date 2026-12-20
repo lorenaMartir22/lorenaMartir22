@@ -17,6 +17,8 @@
  
 ### Projects
  
+[![Vibe2Web](https://img.shields.io/badge/Vibe2Web-AI%20visual%20identity%20generator-ff4f8b?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=141321)](https://github.com/lorenaMartir22/vibe2web)
+ 
 [![web-equipo](https://img.shields.io/badge/web--equipo-Team%20website%20with%20Gitflow-ff4f8b?style=for-the-badge&logo=github&logoColor=white&labelColor=141321)](https://github.com/lorenaMartir22/web-equipo)
 [![DWEC](https://img.shields.io/badge/DWEC-JavaScript%20exercises-ff4f8b?style=for-the-badge&logo=javascript&logoColor=white&labelColor=141321)](https://github.com/lorenaMartir22/DWEC-26-27Lorena)
  
