@@ -18,6 +18,7 @@
 <p>
 <a href="https://github.com/lorenaMartir22/vibe2web"><img src="assets/projects/vibe2web.svg" width="270" alt="Vibe2Web: AI visual identity generator" /></a>
 <a href="https://github.com/lorenaMartir22/matchwear"><img src="assets/projects/matchwear.svg" width="270" alt="Matchwear: football kit store desktop app" /></a>
+</p>
 
 ### Tech Stack
 
