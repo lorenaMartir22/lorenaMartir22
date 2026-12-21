@@ -26,9 +26,20 @@
 
 ### Tech Stack
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,java,nodejs,react&perline=8" alt="HTML, CSS, JavaScript, PHP, MySQL, Java, Node.js, React" />
-<br />
-<img src="https://skillicons.dev/icons?i=angular,vue,wordpress,git,github,vscode,ps,ae&perline=8" alt="Angular, Vue, WordPress, Git, GitHub, VS Code, Photoshop, After Effects" />
+**Frontend**<br />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,angular,vue" alt="HTML, CSS, JavaScript, React, Angular, Vue" />
+
+**Backend**<br />
+<img src="https://skillicons.dev/icons?i=php,nodejs,java" alt="PHP, Node.js, Java" />
+
+**Database**<br />
+<img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
+
+**Tools**<br />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,wordpress" alt="Git, GitHub, VS Code, WordPress" />
+
+**Design**<br />
+<img src="https://skillicons.dev/icons?i=ps,ae" alt="Photoshop, After Effects" />
 
 ### Stats
  
