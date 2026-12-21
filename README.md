@@ -1,6 +1,6 @@
 <div align="center">
  
-## Hi, I'm Lorena Mártir
+<img src="assets/whoami.svg" alt="Hi, I'm Lorena Mártir, full stack web developer in training" width="540" />
  
 [![GitHub](https://img.shields.io/badge/@lorenaMartir22-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/lorenaMartir22)
 [![Email](https://img.shields.io/badge/martirmorenolorena@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:martirmorenolorena@gmail.com)
