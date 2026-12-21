@@ -1,6 +1,10 @@
 <div align="center">
  
-<img src="assets/whoami.svg" alt="Hi, I'm Lorena Mártir, full stack web developer in training" width="760" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/whoami-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/whoami-light.svg" />
+  <img src="assets/whoami-dark.svg" alt="Lorena Mártir, full stack web developer in training" width="760" />
+</picture>
  
 [![GitHub](https://img.shields.io/badge/@lorenaMartir22-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/lorenaMartir22)
 [![Email](https://img.shields.io/badge/martirmorenolorena@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:martirmorenolorena@gmail.com)

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="150" viewBox="0 0 760 150" role="img" aria-label="Lorena Mártir, full stack web developer in training">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}</style>
+<defs><clipPath id="c"><rect x="265.8" y="10" height="34" width="0">
+<set attributeName="width" to="147.2" begin="0.40s" fill="freeze"/>
+<animate attributeName="width" begin="0.75s" dur="0.54s" calcMode="discrete" values="147.2;160.4;173.6;186.8;200.0;213.2;226.4" fill="freeze"/>
+</rect></clipPath></defs>
+<text x="267.8" y="36" clip-path="url(#c)" style="font-size:22px"><tspan fill="#0E7C86">~/lorena</tspan><tspan fill="#D6246E"> $ </tspan><tspan fill="#1F2328">whoami</tspan></text>
+<text x="380.0" y="92" text-anchor="middle" fill="#1F2328" opacity="0" style="font-size:42px;font-weight:700">Lorena Mártir<set attributeName="opacity" to="1" begin="1.59s" fill="freeze"/></text>
+<text x="380.0" y="130" text-anchor="middle" fill="#59636E" opacity="0" style="font-size:20px">full stack web developer in training<set attributeName="opacity" to="1" begin="1.79s" fill="freeze"/></text>
+<rect x="551.8" y="60" width="21" height="40" fill="#D6246E" opacity="0">
+<set attributeName="opacity" to="1" begin="1.59s"/>
+<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" begin="1.99s" repeatCount="indefinite"/></rect>
+</svg>
