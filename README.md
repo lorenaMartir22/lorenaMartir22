@@ -26,20 +26,13 @@
 
 ### Tech Stack
 
-**Frontend**<br />
-<img src="https://skillicons.dev/icons?i=html,css,js,react,angular,vue" alt="HTML, CSS, JavaScript, React, Angular, Vue" />
-
-**Backend**<br />
-<img src="https://skillicons.dev/icons?i=php,nodejs,java" alt="PHP, Node.js, Java" />
-
-**Database**<br />
-<img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
-
-**Tools**<br />
-<img src="https://skillicons.dev/icons?i=git,github,vscode,wordpress" alt="Git, GitHub, VS Code, WordPress" />
-
-**Design**<br />
-<img src="https://skillicons.dev/icons?i=ps,ae" alt="Photoshop, After Effects" />
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="33%"><b>Frontend</b><br /><br /><img src="https://skillicons.dev/icons?i=html,css,js,react,angular,vue&perline=3" alt="HTML, CSS, JavaScript, React, Angular, Vue" /></td>
+    <td align="center" valign="top" width="33%"><b>Backend &amp; Data</b><br /><br /><img src="https://skillicons.dev/icons?i=php,nodejs,java,mysql&perline=2" alt="PHP, Node.js, Java, MySQL" /></td>
+    <td align="center" valign="top" width="33%"><b>Tools &amp; Design</b><br /><br /><img src="https://skillicons.dev/icons?i=git,github,vscode,wordpress,ps,ae&perline=3" alt="Git, GitHub, VS Code, WordPress, Photoshop, After Effects" /></td>
+  </tr>
+</table>
 
 ### Stats
  
