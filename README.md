@@ -18,12 +18,6 @@
 <p>
 <a href="https://github.com/lorenaMartir22/vibe2web"><img src="assets/projects/vibe2web.svg" width="270" alt="Vibe2Web: AI visual identity generator" /></a>
 <a href="https://github.com/lorenaMartir22/matchwear"><img src="assets/projects/matchwear.svg" width="270" alt="Matchwear: football kit store desktop app" /></a>
-</p>
-<p>
-<a href="https://github.com/lorenaMartir22/web-equipo"><img src="assets/projects/web-equipo.svg" width="270" alt="web-equipo: team website with Gitflow" /></a>
-<a href="https://github.com/lorenaMartir22/DWEC-26-27Lorena"><img src="assets/projects/dwec.svg" width="270" alt="DWEC: JavaScript exercises" /></a>
-<a href="https://github.com/lorenaMartir22/Despliegue-DAW"><img src="assets/projects/despliegue-daw.svg" width="270" alt="Despliegue-DAW: web deployment" /></a>
-</p>
 
 ### Tech Stack
 
