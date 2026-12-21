@@ -18,11 +18,11 @@
 ### Projects
  
 [![Vibe2Web](https://img.shields.io/badge/Vibe2Web-AI%20visual%20identity%20generator-ff4f8b?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=141321)](https://github.com/lorenaMartir22/vibe2web)
+[![Matchwear](https://img.shields.io/badge/Matchwear-Football%20kit%20store%20app-ff4f8b?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=141321)](https://github.com/lorenaMartir22/matchwear)
  
 [![web-equipo](https://img.shields.io/badge/web--equipo-Team%20website%20with%20Gitflow-ff4f8b?style=for-the-badge&logo=github&logoColor=white&labelColor=141321)](https://github.com/lorenaMartir22/web-equipo)
 [![DWEC](https://img.shields.io/badge/DWEC-JavaScript%20exercises-ff4f8b?style=for-the-badge&logo=javascript&logoColor=white&labelColor=141321)](https://github.com/lorenaMartir22/DWEC-26-27Lorena)
  
-[![proyectoJAVA](https://img.shields.io/badge/proyectoJAVA-OOP%20in%20Java-ff4f8b?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=141321)](https://github.com/lorenaMartir22/proyectoJAVA)
 [![Despliegue-DAW](https://img.shields.io/badge/Despliegue--DAW-Web%20deployment-ff4f8b?style=for-the-badge&logo=serverfault&logoColor=white&labelColor=141321)](https://github.com/lorenaMartir22/Despliegue-DAW)
  
 ### Tech Stack
