@@ -11,9 +11,7 @@
  
 🤖 *Interested in **AI** and **Big Data**.*
  
-🎓 *Web Application Development student | 🏢 Intern at Tu Asistente de IA S.L. | 🇬🇧 English C1*
- 
-🌱 *Always learning something new.*
+🎓 *Web Application Development student | 🇬🇧 English C1*
  
 ### Projects
  
